@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>히라가나 메인</title>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y23H9MYEP7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-Y23H9MYEP7');
+  </script>
+  
+  <link rel="stylesheet" href="../../common/css/common.css">
+  <link rel="stylesheet" href="hiragana.css">
+  <style>
+    body {
+      text-align: center;
+      padding-top: 3.5rem; /* survey-notice height */
+    }
+    .survey-notice {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1em 0;
+      background-color: #e0e0ff;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #333;
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+  <div class="survey-notice">(insta)sl_hye0n에서 설문조사 한 번 씩 부탁드려요!</div>
+  <h1>히라가나 학습</h1>
+  <div class="select-btns">
+    <a href="../text/hiragana_text.html">히라가나 글자 게임</a>
+    <a href="../word/hiragana_word.html">히라가나 단어 게임</a>
+  </div>
+  
+  <div class="library-buttons">
+    <button id="show-hiragana-library-toggle" class="library-btn">나만의 히라가나 도서관 보기</button>
+    <a href="../library/hiragana_library.html" target="_blank" class="library-link">나만의 히라가나 도서관 (새 창)</a>
+  </div>
+
+  <div id="hiragana-library" class="library-container"></div>
+  <div class="home-link"><a href="../../index.html">← 홈으로</a></div>
+  
+  <script src="hiragana.js"></script>
+</body>
+</html>

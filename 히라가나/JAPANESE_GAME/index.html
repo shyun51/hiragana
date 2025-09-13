@@ -1,0 +1,84 @@
+<!-- 텍스트 기반의 학습 자료, 설명, 블로그 포스트 등 콘텐츠를 보강 -->
+<!-- 소개, 연락처, 개인정보처리방침 등 기본 페이지를 추가한 뒤 신청 -->
+<!-- 승인 거절 시, 원인을 개선하여 재신청이 가능 -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>히라가나/가타카나 학습</title>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y23H9MYEP7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-Y23H9MYEP7');
+  </script>
+  
+  <link rel="stylesheet" href="common/css/common.css">
+  <style>
+    body { 
+      margin: 0; 
+      background: #f8f8ff;
+      text-align: center;
+    }
+    .survey-notice {
+      padding: 1em 0;
+      background-color: #e0e0ff;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #333;
+    }
+    main {
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      justify-content: center; 
+      min-height: 80vh;
+    }
+    h1 { 
+      margin-bottom: 40px; 
+      font-size: 2.2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    
+    /* 반응형 디자인 */
+    @media (max-width: 768px) {
+      h1 {
+        margin-bottom: 30px;
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      h1 {
+        margin-bottom: 25px;
+        font-size: 1.5rem;
+        letter-spacing: 0.5px;
+      }
+    }
+    
+    @media (max-width: 320px) {
+      h1 {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="survey-notice">(insta)sl_hye0n에서 설문조사 한 번 씩 부탁드려요!</div>
+  <main>
+    <h1>히라가나 / 가타카나 학습</h1>
+    <div class="select-btns">
+      <a href="hiragana/main/hiragana.html">히라가나</a>
+      <a href="katakana/main/katakana.html">가타카나</a>
+    </div>
+  </main>
+</body>
+</html>

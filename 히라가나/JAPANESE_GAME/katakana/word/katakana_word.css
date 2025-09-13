@@ -1,0 +1,121 @@
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f8f8ff;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.game-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.corgi-title-img {
+    height: 50px;
+    margin-right: 15px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+#quiz-area {
+    margin-bottom: 20px;
+}
+
+#katakana-word {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#word-answer-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+#word-feedback {
+    min-height: 24px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.correct {
+    color: #28a745;
+}
+
+.wrong {
+    color: #dc3545;
+}
+
+.info {
+    color: #17a2b8;
+}
+
+#word-progress {
+    color: #6c757d;
+}
+
+.game-footer .btn,
+.button-group .btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    margin: 5px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+#word-restart-btn {
+    display: none;
+}
+
+.nav-btns {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    #katakana-word {
+        font-size: 2.5rem;
+    }
+
+    #word-answer-input {
+        font-size: 1rem;
+    }
+}
